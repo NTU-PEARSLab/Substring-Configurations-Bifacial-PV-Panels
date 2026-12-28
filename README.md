@@ -3,6 +3,27 @@ Resources for “Statistical Performance Evaluation of Alternative Substring Con
 
 Wiley Link: https://onlinelibrary.wiley.com/doi/10.1002/pip.70155
 
+
+# Matlab Figure Files
+These are the Matlab Figure files for the generated graphs used in the paper. Please refer to the paper for the descriptions. Seven Matlab .fig files are included in the .zip file below.
+
+Zip File: Matlab_Figure_Files_20261216
+
+Contains:
+> Figure4.fig
+
+> Figure6a.fig
+
+> Figure6b.fig
+
+> Figure6c.fig
+
+> Figure7.fig
+
+> Figure8.fig
+
+> Figure9.fig
+
 # Citation Information
 If you use the above files or utilize knowledge from the article, please cite our work!
 
