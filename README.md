@@ -5,7 +5,7 @@ Wiley Link: https://onlinelibrary.wiley.com/doi/10.1002/pip.70155
 
 
 # Matlab Figure Files
-These are the Matlab Figure files for the generated graphs used in the paper. Please refer to the paper for the descriptions. Seven Matlab .fig files are included in the .zip file below. Note that Fig. 7-9 are larger files because they each plot large datasets.
+These are the Matlab Figure files for the generated graphs used in the paper. Please refer to the paper for the descriptions. Seven Matlab .fig files are included in the .zip files below. Note that Fig. 7-9 are larger files because they each plot large datasets.
 
 Zip File: Matlab_Figure_4-7_Files_20261216
 
